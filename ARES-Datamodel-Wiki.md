@@ -1,6 +1,6 @@
 # ARES Datamodel
 
-**Generated Protobuf and gRPC C# classes for the ARES Datamodel**
+**The ARES Datamodel repository hosts the Protobuf definitions and generated artifacts (C#/.NET and Python) that define the data interface layer for the ARES project.**
 
 ---
 
