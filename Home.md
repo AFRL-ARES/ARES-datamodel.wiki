@@ -1,1 +1,1 @@
-Welcome to the ARES-datamodel wiki!
+Welcome to the ARES Datamodel wiki!
